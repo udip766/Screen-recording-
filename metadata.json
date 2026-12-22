@@ -1,0 +1,6 @@
+{
+  "name": "Screen Recorder",
+  "description": "One UI inspired screen recorder with draggable floating controls, notification shortcut, quick settings tile, and live screen annotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

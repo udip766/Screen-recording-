@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oneui_blue">#0381FE</color>
+    <color name="oneui_blue_dark">#0066CC</color>
+    <color name="oneui_record_red">#FF3B30</color>
+    <color name="oneui_pause_amber">#FF9F0A</color>
+    <color name="oneui_pill_bg">#E622252A</color>
+    <color name="oneui_pill_stroke">#33FFFFFF</color>
+    <color name="oneui_pill_button_bg">#24FFFFFF</color>
+    <color name="oneui_light_bg">#F2F4F8</color>
+    <color name="oneui_dark_bg">#0C0E12</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

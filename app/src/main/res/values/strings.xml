@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">Screen Recorder</string>
+    <string name="tile_label">Screen recorder</string>
+
+    <!-- Navigation -->
+    <string name="nav_record">Record</string>
+    <string name="nav_recordings">Recordings</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_recording_name">Recording controls</string>
+    <string name="channel_recording_desc">Shows live recording timer with pause, resume, and stop controls</string>
+    <string name="channel_shortcut_name">Quick launch shortcut</string>
+    <string name="channel_shortcut_desc">Persistent notification shortcut to start screen recording or open the floating widget</string>
+    <string name="channel_saved_name">Saved recordings</string>
+    <string name="channel_saved_desc">Alerts when a screen recording is saved with quick play and share actions</string>
+
+    <!-- Notifications -->
+    <string name="notif_recording_title">Recording screen</string>
+    <string name="notif_paused_title">Recording paused</string>
+    <string name="notif_recording_tap_to_open">Tap to open Screen Recorder</string>
+    <string name="notif_shortcut_title">Screen Recorder ready</string>
+    <string name="notif_shortcut_text">Tap Record to capture or Floating bar for popup controls</string>
+    <string name="notif_saved_title">Recording saved</string>
+    <string name="notif_saved_text">Saved to Movies/ScreenRecorder</string>
+    <string name="notif_action_record">Record</string>
+    <string name="notif_action_floating_bar">Floating bar</string>
+    <string name="notif_action_pause">Pause</string>
+    <string name="notif_action_resume">Resume</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_action_play">Play</string>
+    <string name="notif_action_share">Share</string>
+    <string name="notif_action_dismiss">Hide</string>
+
+    <!-- Audio Sources -->
+    <string name="audio_none">No sound</string>
+    <string name="audio_media">Media sounds</string>
+    <string name="audio_media_mic">Media and mic</string>
+    <string name="audio_none_desc">Video only, silent capture</string>
+    <string name="audio_media_desc">Record app &amp; system audio</string>
+    <string name="audio_media_mic_desc">Record apps and your voice</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Samsung One UI style capture</string>
+    <string name="home_sound_settings">Sound settings</string>
+    <string name="home_start_recording">Start recording</string>
+    <string name="home_open_floating_bar">Floating controls</string>
+    <string name="home_close_floating_bar">Hide floating controls</string>
+    <string name="home_pause">Pause</string>
+    <string name="home_resume">Resume</string>
+    <string name="home_stop">Stop</string>
+    <string name="home_status_ready">Ready to capture</string>
+    <string name="home_status_countdown">Starting in %1$d…</string>
+    <string name="home_status_recording">Recording in progress</string>
+    <string name="home_status_paused">Recording paused</string>
+    <string name="home_widget_preview_title">Floating control widget</string>
+    <string name="home_widget_preview_desc">Drag anywhere on screen. Tap icons to test or launch over apps.</string>
+    <string name="home_permission_overlay_title">Allow floating toolbar</string>
+    <string name="home_permission_overlay_desc">Display pause, resume, draw, and stop buttons over other apps.</string>
+    <string name="home_permission_notif_title">Allow notifications</string>
+    <string name="home_permission_notif_desc">Show quick launch shortcut and live recording controls in the shade.</string>
+    <string name="home_permission_mic_title">Microphone access</string>
+    <string name="home_permission_mic_desc">Required to record voice narration alongside app audio.</string>
+    <string name="home_grant">Allow</string>
+    <string name="home_granted">On</string>
+    <string name="home_quick_tile_title">Quick panel shortcut</string>
+    <string name="home_quick_tile_desc">Add the Screen recorder tile to your notification shade for one-tap access.</string>
+    <string name="home_quick_tile_added">Tile added</string>
+    <string name="home_quick_tile_add">Add tile</string>
+    <string name="home_quick_tile_tip">Swipe down twice from the top of your screen, tap Edit, and drag Screen recorder into your quick panel.</string>
+    <string name="home_show_shortcut_notif">Notification shortcut</string>
+    <string name="home_show_shortcut_notif_desc">Keep a quick Record &amp; Floating bar shortcut in your shade</string>
+    <string name="home_recording_saved">Saved to Movies/ScreenRecorder</string>
+    <string name="home_recording_error">Could not start recording: %1$s</string>
+    <string name="home_countdown_cancel">Cancel</string>
+    <string name="home_media_capture_note">Internal app audio requires Android 10+ and apps that permit capture. Microphone fallback works everywhere.</string>
+
+    <!-- Recordings -->
+    <string name="recordings_title">Recordings</string>
+    <string name="recordings_count_one">%1$d video</string>
+    <string name="recordings_count_many">%1$d videos</string>
+    <string name="recordings_empty_title">No recordings yet</string>
+    <string name="recordings_empty_desc">Tap Start recording or use the floating control pill to capture your first video.</string>
+    <string name="recordings_play">Play</string>
+    <string name="recordings_share">Share</string>
+    <string name="recordings_delete">Delete</string>
+    <string name="recordings_delete_confirm_title">Delete recording?</string>
+    <string name="recordings_delete_confirm_body">This will permanently remove %1$s from your device.</string>
+    <string name="recordings_cancel">Cancel</string>
+    <string name="recordings_refresh">Refresh</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_video">Video</string>
+    <string name="settings_section_audio">Sound</string>
+    <string name="settings_section_controls">Controls &amp; shortcuts</string>
+    <string name="settings_section_interaction">Touch &amp; display</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_quality">Video quality</string>
+    <string name="settings_fps">Frame rate</string>
+    <string name="settings_countdown">Countdown before start</string>
+    <string name="settings_countdown_off">Off</string>
+    <string name="settings_countdown_sec">%1$d seconds</string>
+    <string name="settings_auto_floating">Show floating controls automatically</string>
+    <string name="settings_auto_floating_desc">Open the draggable popup bar when recording starts</string>
+    <string name="settings_collapse_idle">Start floating bar compact</string>
+    <string name="settings_collapse_idle_desc">Keep the popup pill minimized to a small edge badge</string>
+    <string name="settings_notif_shortcut">Persistent notification shortcut</string>
+    <string name="settings_notif_shortcut_desc">Pin Record and Floating bar buttons in the notification shade</string>
+    <string name="settings_show_taps">Show taps and touches</string>
+    <string name="settings_show_taps_desc">Open Developer options to enable Android touch indicators</string>
+    <string name="settings_save_location">Save location</string>
+    <string name="settings_save_location_value">Internal storage / Movies / ScreenRecorder</string>
+    <string name="settings_haptics">Haptic feedback</string>
+    <string name="settings_haptics_desc">Subtle vibration when tapping floating controls</string>
+    <string name="settings_section_about">Display</string>
+    <string name="settings_display_rate">Display refresh rate</string>
+
+    <!-- Overlay Content Descriptions -->
+    <string name="cd_floating_drag">Drag floating control bar</string>
+    <string name="cd_floating_record">Start screen recording</string>
+    <string name="cd_floating_pause">Pause recording</string>
+    <string name="cd_floating_resume">Resume recording</string>
+    <string name="cd_floating_stop">Stop recording</string>
+    <string name="cd_floating_draw">Toggle screen drawing</string>
+    <string name="cd_floating_collapse">Collapse floating bar</string>
+    <string name="cd_floating_expand">Expand floating bar</string>
+    <string name="cd_floating_close">Close floating bar</string>
+    <string name="cd_draw_undo">Undo last stroke</string>
+    <string name="cd_draw_clear">Clear drawing</string>
+    <string name="cd_draw_done">Finish drawing</string>
+    <string name="cd_draw_color">Select brush color</string>
+</resources>
